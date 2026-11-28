@@ -3840,6 +3840,7 @@ https://github.com/holgerlembke/st7567sfGK
 https://github.com/HomeControlAS/homecontrol-mqtt
 https://github.com/HomeDing/HomeDing
 https://github.com/HomeSpan/HomeSpan
+https://github.com/HomeSpan/SpanCast
 https://github.com/honvl/Seeed-Xiao-NRF52840-Battery
 https://github.com/horihiro/esp8266-google-home-notifier
 https://github.com/horihiro/esp8266-google-tts
@@ -10562,3 +10563,7 @@ https://github.com/Madmaxcoder2612/filter2c
 https://github.com/NonStopBle/RelinkIoT-Arduino
 https://github.com/OmnIoT/agrinovo-arduino
 https://github.com/NodexaCloud/nodexa-cloud-arduino-library
+https://github.com/figamore/closed-loop-28BYJ48-AS5600
+https://gitlab.com/vieiderelias-unibz/qdollarrecognizer
+https://github.com/12ib21/ESP32-Mqtt
+https://github.com/Gejakem/TimedBounce2
